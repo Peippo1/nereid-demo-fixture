@@ -1,0 +1,13 @@
+{
+  "name": "nereid-demo-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "format:check": "prettier --check .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "prettier": "3.9.5"
+  }
+}
