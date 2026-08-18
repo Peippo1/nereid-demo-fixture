@@ -1,3 +1,5 @@
 export function greeting(name) {
-  return `Hello, ${name}!`;
+  const displayName = name.trim().replace(/\s+/g, " ") || "friend";
+
+  return `Hello, ${displayName}!`;
 }
